@@ -1,5 +1,3 @@
-/* eslint-env browser */
-
 const level = (() => {
 	if (!('navigator' in globalThis)) {
 		return 0;
